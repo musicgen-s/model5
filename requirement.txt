@@ -1,0 +1,6 @@
+from gtts import gTTS
+from IPython.display import Audio
+text = "Hello, this is a simple text to speech example."
+tts = gTTS(text)
+tts.save("output_speech.mp3")
+Audio("output_speech.mp3")
